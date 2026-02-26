@@ -1,0 +1,9 @@
+{
+  "name": "clawd-knowledge-base",
+  "version": "1.0.0",
+  "description": "Persistent knowledge base for Research Agent",
+  "main": "index.js",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0"
+  }
+}
